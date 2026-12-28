@@ -428,7 +428,7 @@ New Block,new-block,"<div class=""blocks-promo"">
 {{widget type=""Magento\CatalogWidget\Block\Product\ProductsList"" products_per_page=""4"" products_count=""4"" template=""product/widget/content/grid.phtml"" conditions_encoded=""^[`1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Combine`,`aggregator`:`all`,`value`:`1`,`new_child`:``^],`1--1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Product`,`attribute`:`new`,`operator`:`==`,`value`:`1`^]^]""}}"
 "Home Page Block",home-page-block,"<div class=""blocks-promo"">
    <a href=""{{category key=""yoga-new""}}"" class=""block-promo home-main"">
-       <img src=""{{media url=""wysiwyg/home/home-main.jpg""}}"" alt="""" />
+       <img src=""{{media url=""wysiwyg/home/home-main.jpg""}}"" alt="""" fetchpriority=""high"" />
        <span class=""content bg-white"">
            <span class=""info"">New Luma Yoga Collection</span>
            <strong class=""title"">Get fit and look fab in new seasonal styles</strong>
@@ -437,7 +437,7 @@ New Block,new-block,"<div class=""blocks-promo"">
    </a>
    <div class=""block-promo-wrapper block-promo-hp"">
        <a href=""{{category key=""pants-all""}}"" class=""block-promo home-pants"">
-           <img src=""{{media url=""wysiwyg/home/home-pants.jpg""}}"" alt="""" />
+           <img src=""{{media url=""wysiwyg/home/home-pants.jpg""}}"" alt="""" loading=""lazy"" />
            <span class=""content"">
                <strong class=""title"">20% OFF</strong>
                <span class=""info"">Luma pants when you shop today*</span>
@@ -445,7 +445,7 @@ New Block,new-block,"<div class=""blocks-promo"">
            </span>
        </a>
        <a href=""{{category key=""tees-all""}}"" class=""block-promo home-t-shirts"">
-           <span class=""image""><img src=""{{media url=""wysiwyg/home/home-t-shirts.png""}}"" alt="""" /></span>
+           <span class=""image""><img src=""{{media url=""wysiwyg/home/home-t-shirts.png""}}"" alt="""" loading=""lazy"" /></span>
            <span class=""content"">
                <strong class=""title"">Even more ways to mix and match</strong>
                <span class=""info"">Buy 3 Luma tees get a 4th free</span>
@@ -453,7 +453,7 @@ New Block,new-block,"<div class=""blocks-promo"">
            </span>
        </a>
        <a href=""{{category key=""erin-recommends""}}"" class=""block-promo home-erin"">
-           <img src=""{{media url=""wysiwyg/home/home-erin.jpg""}}"" alt="""" />
+           <img src=""{{media url=""wysiwyg/home/home-erin.jpg""}}"" alt="""" loading=""lazy"" />
            <span class=""content"">
                <strong class=""title"">Take it from Erin</strong>
                <span class=""info"">Luma founder Erin Renny shares her favorites!</span>
@@ -461,7 +461,7 @@ New Block,new-block,"<div class=""blocks-promo"">
            </span>
        </a>
        <a href=""{{category key=""performance-fabrics""}}"" class=""block-promo home-performance"">
-           <img src=""{{media url=""wysiwyg/home/home-performance.jpg""}}"" alt="""" />
+           <img src=""{{media url=""wysiwyg/home/home-performance.jpg""}}"" alt="""" loading=""lazy"" />
            <span class=""content bg-white"">
                <strong class=""title"">Science meets performance</strong>
                <span class=""info"">Wicking to raingear, Luma covers&nbsp;you</span>
@@ -469,7 +469,7 @@ New Block,new-block,"<div class=""blocks-promo"">
            </span>
        </a>
        <a href=""{{category key=""eco-friendly""}}"" class=""block-promo home-eco"">
-           <img src=""{{media url=""wysiwyg/home/home-eco.jpg""}}"" alt="""" />
+           <img src=""{{media url=""wysiwyg/home/home-eco.jpg""}}"" alt="""" loading=""lazy"" />
            <span class=""content bg-white"">
                <strong class=""title"">Twice around, twice as nice</strong>
                <span class=""info"">Find conscientious, comfy clothing in our <nobr>eco-friendly</nobr> collection</span>
